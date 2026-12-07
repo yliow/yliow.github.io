@@ -1,3 +1,15 @@
+>>>>> move all data into fre.csv
+
+EMAILS:
+* FIRST = sent first cold email
+* RESP1 = school responded to FIRST
+* SECOND EMAIL = school already replied. email to remind them about scholarship.
+* RESP2 = school responded to SECOND
+
+2026-12-06: Al Sanad FIRST EMAIL
+2026-12-06: Kogakuin FIRST EMAIL (sent in 2026/08)
+2026-12-06: Ascot FIRST EMAIL (sent in 2026/08)
+
 Tier 1: High Selectivity / Flagship Reputation
 International Christian University High School (ICUHS): Top-tier standing in Japan's domestic/returnee high school ecosystem, with strong academic selectivity and university placement. Note for CCCS-Japan: Verify how many seniors take A-Levels/CIE versus domestic or other global tracks before prioritizing.
 
@@ -17,3 +29,15 @@ Camelot International School: Small Tokyo school offering IGCSE and A-Levels wit
 
 International British Online School (iBOS): UK-based online school rather than a Japan-based physical school, with limited Japan-specific ranking data. Note for CCCS-Japan: Lower priority unless you specifically want to recruit globally/UK-based online A-Level students.
 
+Suggested Integer Ranking Scheme
+1 — Tier 1 High Schools (Top Priority / Direct Outreach): Established physical or large online high schools offering A-Levels, CIE, IAL, or IB tracks with strong academic standing or high recruitment yield (e.g., Harrow Appi, ICUHS, Crimson Global Academy, GIIS).
+
+2 — Tier 2 High Schools (Secondary Priority / Targeted Outreach): Smaller, newer, or specialized high schools with A-Level/Cambridge tracks and smaller senior cohorts (e.g., Al Sanad, Ascot, Camelot, Everest, plus UK-based online iBOS if included).
+
+3 — Overseas-Focused Prep & Tutoring Providers (Indirect / Flyer Outreach): Boutique or overseas-track prep schools that advise students heading abroad and may share scholarship flyers/sheets with eligible seniors (e.g., ELT School).
+
+4 — Domestic Cram Schools / Juku (Low Priority / Selective Outreach): Large cram schools focused mainly on Japanese entrance exams or top-tier domestic/Ivy tracks—email selectively with a clear CS/scholarship hook.
+
+5 — Exam Boards & Test Centers (Non-Outreach / Do Not Bulk-Email): Official exam administrators/venues (e.g., British Council, Cambridge Centre) where direct student email blasts aren't possible.
+
+6 — No High School / Inactive for Current Cycle (Skip in Emailer): Schools serving only younger grades (e.g., Chuo International School) or entries with missing/unusable contact info (e.g., Giga Vision Global Prep).
