@@ -3,6 +3,7 @@ from all import *
 
 import sys
 country = ' '.join(sys.argv[1:])
+country = country.replace('-', ' ')
 print("country:", country)
 
 d0 = get_config(country)
