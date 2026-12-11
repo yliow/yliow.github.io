@@ -5,7 +5,7 @@ EMAILS:
 * RESP1 = school responded to FIRST
 * SECOND EMAIL = school already replied. email to remind them about scholarship.
 * RESP2 = school responded to SECOND
-
+  
 2026-12-06: Al Sanad FIRST EMAIL
 2026-12-06: Kogakuin FIRST EMAIL (sent in 2026/08)
 2026-12-06: Ascot FIRST EMAIL (sent in 2026/08)
