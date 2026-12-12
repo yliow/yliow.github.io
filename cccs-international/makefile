@@ -18,7 +18,7 @@ $(COUNTRIES):
 
 	$(PYTHON) src/main.py $(COUNTRY_NAME_CAPS)
 	mkdir -p cccs-$@
-	mv cccs-$@.html cccs-$@/index.html
+	cp cccs-$@.html cccs-$@/index.html
 	$(OPEN) cccs-$@/index.html
 
 # Cleans up all generated country folders and stray HTML files
